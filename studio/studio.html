@@ -1,0 +1,39 @@
+<div id="lab" lang="zh-CN">
+<header class="top"><div class="wrap">
+<div class="brand"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M3 9a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H14l-9 6v-8q-2-2-2-5" fill="#12b8a4"/><path d="M12 20a6 6 0 0 1 6-6h13q6 0 6 6v18l-8-5H18q-6 0-6-6Z" fill="#16675f"/><path d="M19 21h11m-11 5h6" stroke="white" stroke-linecap="round" stroke-width="2"/></svg>问句实验室</div>
+<nav aria-label="主导航"><button data-page="match"><i data-ico="match"></i>语义匹配</button><button data-page="compare"><i data-ico="compare"></i>多模型对比</button><button data-page="insight"><i data-ico="chart"></i>实验分析</button></nav>
+<span id="device" class="device"></span>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><h1 id="title"></h1><p id="sub"></p></div><div class="dataset" id="corpus"><i data-ico="db"></i>AFQMC<span>金融问句</span></div>
+<div id="split" class="toggle" hidden><button data-split="val">验证集 · 4,316</button><button data-split="test">测试集 · 2,000</button></div></div>
+<div id="work">
+<div id="entry" class="panel">
+<div class="row"><h2><i data-ico="edit"></i>输入问句</h2><button class="quiet" id="clear"><i data-ico="trash"></i>清空</button></div>
+<div class="fields">
+<label><span><b>A</b>问句 A<small id="ca"></small></span><textarea rows="2" maxlength="120" id="qa" placeholder="输入第一条金融问句…"></textarea></label>
+<button id="swap" aria-label="交换两条问句" title="交换并重新判断"><i data-ico="swap"></i></button>
+<label><span><b>B</b>问句 B<small id="cb"></small></span><textarea rows="2" maxlength="120" id="qb" placeholder="输入第二条金融问句…"></textarea></label>
+</div>
+<div class="examples"><span>试试示例</span><div id="samples"></div></div>
+<div id="models" hidden>
+<div class="row"><h3>参与对比的模型 <small id="chosen"></small></h3><button class="link" id="choose">全选</button></div>
+<div id="choices"></div></div>
+<button class="run" id="run"></button><div role="alert" id="warning"></div>
+</div>
+<div id="outcome" class="panel" aria-live="polite"></div>
+</div>
+<section id="comparison" class="panel" hidden aria-live="polite"></section>
+<section id="data" hidden>
+<div class="panel" id="stats"></div>
+<div class="duo">
+<div class="panel"><div class="row"><h2><i data-ico="chart"></i>模型表现</h2><select id="metric" aria-label="排名指标"></select></div>
+<div id="bars"></div><p class="note" id="tip"></p></div>
+<div class="panel"><div class="row"><h2><i data-ico="grid"></i>混淆矩阵</h2><select id="model" aria-label="分析模型"></select></div><div id="matrix"></div></div>
+</div>
+<div class="panel"><div class="row"><h2><i data-ico="case"></i>案例分析</h2><span id="caseModel"></span></div><div id="filters"></div><div id="case"></div></div>
+<div class="panel"><h2><i data-ico="compare"></i>完整指标</h2><div id="all"></div></div>
+</section>
+<div class="foot"><span>AFQMC &nbsp; / &nbsp; 中文短文本语义相似度计算系统</span><span id="meta"></span></div>
+</main>
+</div>

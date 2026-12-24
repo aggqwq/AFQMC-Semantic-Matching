@@ -1,0 +1,41 @@
+{
+  "raw_sha256": "5a4cb1556b833010c329fa2ad2207d9e98fc94071b7e474015e9dd7c385db4dc",
+  "url": "https://storage.googleapis.com/cluebenchmark/tasks/afqmc_public.zip",
+  "seed": 42,
+  "official_unlabeled": 3861,
+  "cleaning": {
+    "train": {
+      "raw": 34334,
+      "empty": 0,
+      "conflicts": 0,
+      "duplicates": 2,
+      "overlap_with_dev": 0
+    },
+    "dev": {
+      "raw": 4316,
+      "empty": 0,
+      "conflicts": 0,
+      "duplicates": 0
+    }
+  },
+  "splits": {
+    "train": {
+      "size": 32332,
+      "positive": 9957,
+      "negative": 22375,
+      "sha256": "3a1007d12d8de06a6d634674d5b0c332018d9eba08cecf9ce4512086e16443e6"
+    },
+    "val": {
+      "size": 4316,
+      "positive": 1338,
+      "negative": 2978,
+      "sha256": "177e965737a266829b7b86ca90de3fe493556bd5078ae487586c8f42d733becd"
+    },
+    "test": {
+      "size": 2000,
+      "positive": 616,
+      "negative": 1384,
+      "sha256": "da026423411603752ae5bec479c32c3563bd1a0f962bed0fafe1d5e5cae9a953"
+    }
+  }
+}
